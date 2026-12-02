@@ -19,7 +19,7 @@ module DummyRailsIntegration
     path = "tmp/#{name}.png"
     full_path = File.join(GEM_PATH, path)
     FileUtils.mkdir_p(File.dirname(full_path))
-    page.driver.render(full_path, full: true)
+    page.driver.save_screenshot(full_path, full: true)
     STDERR.puts "Screenshot saved to #{path}"
   end
 
